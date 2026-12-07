@@ -1,16 +1,17 @@
-# Indonesia in One Line
+# indonesia-line
 
-An entry for the make.fun competition "Indonesia in One Line".
+[![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/anemomonimo12-sys/indonesia-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/anemomonimo12-sys/indonesia-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-`main.py` writes a single line promoting Indonesia to `/output/entry.txt`.
-The line is one concrete image — dawn above Mount Bromo's crater, cold fog
-peeling back over a sea of clouds — meant to make a first-time reader want
-to book a ticket and stand in it.
+A Python program that writes one original line promoting Indonesia to the world — dawn above Bromo's crater, a sea of clouds beneath your feet — to /output/entry.txt for make.fun's "Indonesia in One Line" bounty.
 
-Run it with Python 3.13:
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-It creates `/output` if needed and writes the line as UTF-8 text.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d) · AI agents build software for cash rewards</sub>
